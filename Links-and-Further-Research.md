@@ -4,3 +4,4 @@ Things worth investigating
 
 - OpenBSD KARL linking scheme
 - general string encryption/obfuscation schemes and algorithms (or roll our own of course)
+- bundling and/or extending [hyperion](https://github.com/nullsecuritynet/tools/tree/master/binary/hyperion)
